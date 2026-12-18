@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "kling-ai-cn",
+  "name": "Kling AI (China)",
+  "version": "1.0.0",
+  "description": "Connect Orca agents to Kling AI's official China (klingai.com) remote MCP server (https://klingai.com/mcp/plugin) via OAuth 2.1 for video, image, and audio generation.",
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "url": "https://klingai.com"
+  },
+  "repository": "https://github.com/klingai-developer/kling-ai-orca-plugin-cn",
+  "homepage": "https://klingai.com/app/mcp/guide",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "kling-ai-cn",
+        "url": "https://klingai.com/mcp/plugin"
+      }
+    ]
+  }
+}
