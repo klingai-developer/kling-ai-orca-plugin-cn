@@ -4,7 +4,7 @@
   "execution": "declarative",
   "id": "kling-ai-cn",
   "name": "Kling AI (China)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Orca agents to Kling AI's official China (klingai.com) remote MCP server (https://klingai.com/mcp/plugin) via OAuth 2.1 for video, image, and audio generation.",
   "author": {
     "name": "KLING AI Pte Ltd",
@@ -14,6 +14,10 @@
   "homepage": "https://klingai.com/app/mcp/guide",
   "license": "MIT",
   "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Kling AI China official remote MCP server banner with capabilities overview"
+  },
   "engines": {
     "orca": ">=1.4.276"
   },
