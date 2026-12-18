@@ -7,7 +7,7 @@ Official Orca plugin connecting Orca agents to **可灵 AI (Kling AI) China's ho
 ## What this plugin adds
 
 - **MCP Server (`kling-ai-cn`)**: Registers `https://klingai.com/mcp/plugin` (Streamable HTTP + OAuth 2.1 DCR + PKCE) under **Settings → MCP servers → From plugins**.
-- **Capabilities**: 文生图/图生图、文生视频/图生视频（可灵 4.5 / 4.0 / Flash、全能参考 Omni-Ref、动作控制、草稿升级成片）、可灵 Audio 1.0 音频生成与编辑、主体与音色管理及异步任务轮询。
+- **Capabilities**: 文生图/图生图、文生视频/图生视频（可灵 4.5 Preview / 4.0 / Flash、全能参考 Omni-Ref、动作控制、草稿升级成片）、可灵 Audio 1.0 音频生成与编辑、主体与音色管理及异步任务轮询。
 - **No static API keys**: Each user signs in with their own China (`klingai.com`) account via OAuth 2.1.
 
 ## Install in Orca
